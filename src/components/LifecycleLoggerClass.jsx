@@ -42,4 +42,4 @@ class LifecycleLoggerClass extends Component {
   }
 }
 
-export default LifecycleLogger;
+export default LifecycleLoggerClass;
